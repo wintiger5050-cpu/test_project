@@ -4,4 +4,4 @@ import numpy as np
 import seaborn as sns
 penguins = sns.load_dataset("penguins")
 
-penguins.head(5)
+penguins.head(6)
